@@ -2,7 +2,7 @@
 
 employees=[
     {"empid":101, "name": "john", "salary":10000},
-    {"empid":102, "name": "jane", "salary":20000},
+    {"empid":999, "name": "jane", "salary":20000},
     {"empid":103, "name": "doe", "salary":30000}
 ]
 
@@ -18,7 +18,7 @@ def display_employee_by_id(empid):
     for emp in employees:
         if emp["empid"] == empid:
             return emp
-    return "employee not found"
+    return f"employee with ID {empid} not found"
             
    
 
@@ -34,7 +34,7 @@ print("employee details:")
 display_employee()
 
 print("employee details by ID:")
-print(display_employee_by_id(102))
+print(display_employee_by_id(999))
 
 print("total salary:")
 print(total_salary())
